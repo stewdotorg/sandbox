@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment files (keep .env.example as a template)
+.env
+
+# Logs
+logs/
+*.log
+
+# Sandcastle worktrees
+.sandcastle/worktrees/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
